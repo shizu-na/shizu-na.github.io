@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アカウント・データ削除手順｜買い物＆在庫共有リスト</title>
+  <meta name="description" content="Androidアプリ「買い物＆在庫共有リスト」のアカウントおよび関連データの削除手順をご案内します。">
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+      --accent: #0f766e;
+      --accent-soft: #e6f4f1;
+      --accent-dark: #115e59;
+      --warn-bg: #fff8eb;
+      --warn-border: #f0c36d;
+      --warn-text: #7c4a03;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 15px;
+      -webkit-text-size-adjust: 100%;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .topbar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+    }
+    .topbar-brand {
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 22px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      color: var(--text);
+      line-height: 1.35;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .target-app {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .warn-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 10px;
+      padding: 16px;
+      margin: 16px 0 22px;
+      color: var(--warn-text);
+      font-size: 14px;
+    }
+    .warn-box strong.warn-title {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .warn-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .warn-box li { margin-bottom: 4px; }
+    .warn-box li:last-child { margin-bottom: 0; }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 17px;
+      color: var(--accent-dark);
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+    p { margin: 0 0 12px; }
+    ol, ul {
+      margin: 0 0 12px;
+      padding-left: 22px;
+    }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+    .mail-template {
+      background: var(--accent-soft);
+      border: 1px solid #bfe3de;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    .mail-template p { margin: 0 0 8px; }
+    .mail-template ul { margin: 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="topbar-brand" href="./index.html">← 買い物＆在庫共有リスト トップ</a>
+      <span>アカウント・データ削除手順</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="doc">
+      <h1>アカウント・データ削除手順</h1>
+      <div class="meta">施行日：2027年〇月〇日 ／ 最終更新日：2027年〇月〇日</div>
+
+      <div class="target-app">
+        <strong>対象アプリ：</strong>買い物＆在庫共有リスト（端末上の表示名：買い物＆在庫リスト ／ パッケージID：<code>com.shizuna.restock</code>）
+      </div>
+
+      <p>本アプリのアカウントおよび関連データを削除したい場合は、以下のいずれかの方法でお手続きいただけます。</p>
+
+      <div class="warn-box">
+        <strong class="warn-title">削除前に必ずご確認ください（プレミアムプランご契約中の方）</strong>
+        <ul>
+          <li>本アプリのアカウントを削除しても、<strong>Google Play の定期購入は自動解約されません</strong>。プレミアムプランをご利用中の場合は、必ず先に Google Play ストアアプリの「お支払いと定期購入 ＞ 定期購入」から解約手続きを完了してください。</li>
+          <li>退会後に同じ Google アカウントで再登録しても残り期間は引き継がれず、現在の有効期間が満了するまで同一 Google アカウントでの再購入もできません。</li>
+          <li>削除されたアカウントおよび1人用グループのデータは復元できません。</li>
+        </ul>
+      </div>
+
+      <h2>方法1：アプリ内から即時削除する（推奨）</h2>
+      <p>アプリが端末にインストールされている場合は、アプリ内からいつでも即時削除できます。</p>
+      <ol>
+        <li>端末で「買い物＆在庫リスト」アプリを開き、削除したい Google アカウントでログインします。</li>
+        <li>画面右上の「設定（歯車アイコン）」を開き、画面下部の「アカウントを削除」をタップします。<br>（※グループ未参加の画面では、右上メニューの「アカウントを削除」から実行できます。）</li>
+        <li>確認ダイアログの注意事項を確認のうえ実行すると、アカウント削除が直ちに完了します。</li>
+      </ol>
+
+      <h2>方法2：アプリを削除済み・起動できない場合（メールによる削除申請）</h2>
+      <p>すでにアプリをアンインストールした場合や端末を紛失した場合など、アプリ内から手続きできない場合は、電子メールにて削除をご申請いただけます（Gmail 以外のメールアドレスで作成した Google アカウントをご利用の方も同様に申請可能です）。</p>
+      <div class="mail-template">
+        <p><strong>申請先メールアドレス：</strong><a href="mailto:shizuna.427.shizuna@gmail.com">shizuna.427.shizuna@gmail.com</a></p>
+        <p>ご登録の Google アカウントのメールアドレス（送信できない場合は連絡可能なメールアドレス）から、以下の内容を記載してお送りください。</p>
+        <ul>
+          <li><strong>件名</strong>：アカウント削除依頼（買い物＆在庫共有リスト）</li>
+          <li><strong>本文</strong>：
+            <ul>
+              <li>削除対象の Google アカウントのメールアドレス</li>
+              <li>分かる場合はアプリ内のサポートID（Firebase UID）またはアプリ上の表示名</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+      <p>ご本人確認のうえ、原則として申請受領から <strong>3〜5営業日以内（最長7営業日以内）</strong> に削除処理を実施し、完了のご連絡を返信いたします。</p>
+
+      <h2>削除されるデータと保持・匿名化されるデータ</h2>
+      <ul>
+        <li><strong>即時・完全に削除されるデータ</strong>
+          <ul>
+            <li>アカウント認証情報（Firebase Authentication）およびユーザープロフィール情報</li>
+            <li>ご自身が最後のメンバー（1人用モードを含む）となっているグループの全データ（買い物リスト、在庫、期限、登録情報、ルーティン、作業履歴、グループ設定等）</li>
+          </ul>
+        </li>
+        <li><strong>匿名化されてグループに残るデータ</strong>
+          <ul>
+            <li>2人以上が参加している共有グループ内の買い物リスト・在庫・登録情報・ルーティン等は、他のメンバーが引き続き利用できるようグループ内に保持されます。</li>
+            <li>当該グループ内の作業履歴や更新者名等に含まれるご自身の表示名は「退会したメンバー」へ匿名化され、アカウントとの紐づけは解除されます。</li>
+          </ul>
+        </li>
+        <li><strong>一定期間保管した後に削除されるデータ</strong>
+          <ul>
+            <li><strong>作業履歴（操作ログ）</strong>：作成から約90日後に自動で物理削除されます。</li>
+            <li><strong>お問い合わせ・Web 退会申請メール等</strong>：対応完了から<strong>1年以内</strong>を目安に削除します。</li>
+            <li><strong>決済・返金等に関する取引証憑</strong>：税法その他の法令上の保存義務に基づき、法定保存期間（5〜7年）保管した後に削除します。</li>
+          </ul>
+        </li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="./index.html">トップ・FAQ</a>
+      <a href="./terms.html">利用規約</a>
+      <a href="./privacy.html">プライバシーポリシー</a>
+      <a href="./tokushoho.html">特定商取引法に基づく表記</a>
+    </div>
+    <div>配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：雫凪</div>
+  </footer>
+</body>
+</html>
