@@ -5,326 +5,174 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>買い物＆在庫共有リスト｜公式サポート・各種ご案内</title>
   <meta name="description" content="買い物リスト・家の在庫・賞味期限・家事ルーティンを管理・共有できるAndroidアプリ「買い物＆在庫共有リスト」の公式サポート・FAQ・各種規約ページです。">
-  <style>
-    :root {
-      --bg: #f6f8f7;
-      --surface: #ffffff;
-      --text: #1f2933;
-      --muted: #52606d;
-      --border: #d9e2ec;
-      --accent: #0f766e;
-      --accent-soft: #e6f4f1;
-      --accent-dark: #115e59;
-      --warn-bg: #fff8eb;
-      --warn-border: #f5d08a;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-      font-size: 15px;
-      -webkit-text-size-adjust: 100%;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .hero {
-      background: linear-gradient(135deg, #0f766e 0%, #155e75 100%);
-      color: #ffffff;
-      padding: 40px 20px 36px;
-      text-align: center;
-    }
-    .hero-inner {
-      max-width: 780px;
-      margin: 0 auto;
-    }
-    .badge {
-      display: inline-block;
-      background: rgba(255, 255, 255, 0.18);
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-      letter-spacing: 0.04em;
-    }
-    .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(22px, 5vw, 30px);
-      line-height: 1.35;
-    }
-    .hero p {
-      margin: 0;
-      font-size: 14.5px;
-      color: rgba(255, 255, 255, 0.92);
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px 20px;
-      margin-bottom: 20px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    }
-    h2 {
-      margin: 0 0 14px;
-      font-size: 18px;
-      color: var(--accent-dark);
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--accent-soft);
-    }
-    p { margin: 0 0 12px; }
-    p:last-child { margin-bottom: 0; }
-    .plan-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-      margin-top: 14px;
-    }
-    .plan-box {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px;
-      background: #fbfdfc;
-    }
-    .plan-box.premium {
-      border-color: #99d5cf;
-      background: #f2fbf9;
-    }
-    .plan-title {
-      font-weight: 700;
-      font-size: 15.5px;
-      margin-bottom: 6px;
-      color: var(--text);
-    }
-    .plan-price {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent-dark);
-      margin-bottom: 8px;
-    }
-    .plan-box p {
-      font-size: 13.5px;
-      color: var(--muted);
-      margin: 0;
-    }
-    .nav-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 12px;
-    }
-    .nav-btn {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 16px;
-      background: var(--accent-soft);
-      color: var(--accent-dark);
-      border: 1px solid #bfe3de;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 14.5px;
-      transition: background-color 0.15s ease, transform 0.15s ease;
-    }
-    .nav-btn:hover {
-      background: #d5eee9;
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-    .nav-btn span.arrow {
-      font-size: 16px;
-      margin-left: 8px;
-    }
-    details.faq-item {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin-bottom: 10px;
-      background: #ffffff;
-    }
-    details.faq-item:last-of-type { margin-bottom: 0; }
-    details.faq-item summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: var(--text);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-    details.faq-item summary::-webkit-details-marker { display: none; }
-    details.faq-item summary::after {
-      content: "+";
-      font-size: 18px;
-      line-height: 1.2;
-      color: var(--accent);
-      flex-shrink: 0;
-    }
-    details.faq-item[open] summary::after {
-      content: "−";
-    }
-    .faq-answer {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid #edf2f7;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .contact-box {
-      background: var(--accent-soft);
-      border: 1px solid #bfe3de;
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 12px 0 14px;
-    }
-    .contact-mail {
-      font-weight: 700;
-      font-size: 16px;
-      word-break: break-all;
-    }
-    ul.notes {
-      margin: 0;
-      padding-left: 20px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    ul.notes li { margin-bottom: 6px; }
-    ul.notes li:last-child { margin-bottom: 0; }
-    footer {
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      padding: 24px 16px;
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-bottom: 12px;
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="badge">Android アプリ 公式サポート</div>
-      <h1>買い物＆在庫共有リスト</h1>
-      <p>買い物リスト・家の在庫・賞味期限・家事ルーティンを管理・共有できる Android アプリ</p>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="./index.html">買い物＆在庫共有リスト</a>
+      <nav class="site-nav" aria-label="サイト内ナビゲーション">
+        <ul class="site-nav-list">
+          <li><a class="site-nav-link" href="./index.html" aria-current="page">トップ</a></li>
+          <li><a class="site-nav-link" href="./terms.html">利用規約</a></li>
+          <li><a class="site-nav-link" href="./privacy.html">プライバシーポリシー</a></li>
+          <li><a class="site-nav-link" href="./tokushoho.html">特定商取引法に基づく表記</a></li>
+          <li><a class="site-nav-link" href="./account-deletion.html">アカウント削除</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="card">
-      <h2>アプリの概要・料金</h2>
-      <p>「買い物＆在庫共有リスト」は、1人でも家族・パートナーとでも使える買い物・在庫管理アプリです（プレミアムプラン：月額 360円［税込］／1人の登録で同じグループのメンバー最大6人まで利用可能）。</p>
-      <p>まずはお支払い登録不要・期限なしの<strong>「1人用モード（無料・現在庫30件まで／買い物リスト・登録情報は30件の上限対象外）」</strong>で使い心地をお試しいただけます。</p>
+  <main class="page-main">
+    <div class="content-wrap">
+      <section class="page-hero" aria-labelledby="page-title">
+        <p class="page-hero-kicker">Android アプリ 公式サポート</p>
+        <h1 class="page-hero-title" id="page-title">買い物＆在庫共有リスト</h1>
+        <p class="page-hero-lead">買い物リスト・家の在庫・賞味期限・家事ルーティンを管理・共有できる Android アプリ</p>
+      </section>
 
-      <div class="plan-grid">
-        <div class="plan-box">
-          <div class="plan-title">無料プラン（1人用モード）</div>
-          <div class="plan-price">0円（お支払い登録不要・期限なし）</div>
-          <p>現在庫30件まで（買い物リスト・登録情報は30件の上限対象外）、ルーティン・伝言3件まで、バナー広告表示あり</p>
+      <section class="section" aria-labelledby="heading-legal">
+        <h2 class="section-title" id="heading-legal">各種規約・ご案内</h2>
+        <nav aria-label="規約およびご案内リンク">
+          <ul class="link-list">
+            <li class="link-list-item">
+              <a class="link-list-anchor" href="./terms.html">
+                <span>利用規約</span>
+                <span class="link-list-arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li class="link-list-item">
+              <a class="link-list-anchor" href="./privacy.html">
+                <span>プライバシーポリシー</span>
+                <span class="link-list-arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li class="link-list-item">
+              <a class="link-list-anchor" href="./tokushoho.html">
+                <span>特定商取引法に基づく表記</span>
+                <span class="link-list-arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li class="link-list-item">
+              <a class="link-list-anchor" href="./account-deletion.html">
+                <span>アカウント・データ削除手順</span>
+                <span class="link-list-arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </section>
+
+      <section class="section" aria-labelledby="heading-faq">
+        <h2 class="section-title" id="heading-faq">よくある質問（FAQ）</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">Q. グループの誰か1人がプレミアム登録すれば、他のメンバーも課金が必要ですか？</summary>
+            <div class="faq-answer">
+              いいえ、不要です。同じグループ内の誰か1人がプレミアムプランを契約していれば、そのグループの他のメンバー（最大6人）も追加料金なしでプレミアム機能を利用でき、広告も表示されなくなります。すでにグループ内の誰かが契約している場合は、追加で契約しないでください。なお、契約者がグループを退出または退会すると、他に契約中のメンバーがいない限り、そのグループへのプレミアム適用は終了します。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Q. プレミアムプランを解約すると、これまでのデータは消えますか？</summary>
+            <div class="faq-answer">
+              <p>いいえ、データは削除されません。買い物リスト・在庫・登録情報（色カテゴリーや最大300件の登録日履歴を含む）・ルーティンはそのまま残ります。ただし、次の点にご注意ください。</p>
+              <ul>
+                <li>2人以上が参加しているグループは、1人になるか他のメンバーがプレミアムプランを契約するまで、追加・編集ができなくなります（閲覧・検索・買わずに使い切り・削除・グループ退出はいつでもできます）。</li>
+                <li>作業履歴（操作ログ）は、課金の有無にかかわらず作成から約90日で自動削除されます。無料プランの間は新しく記録されないため、90日を過ぎた履歴は再契約しても戻りません。</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Q. グループ内のデータを別のグループへ移行・コピーできますか？</summary>
+            <div class="faq-answer">
+              グループ間でデータを移行・コピー・統合する機能はありません。また、グループの退出・退会・誤削除などで消えたデータの個別復元にも対応していません。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Q. 機種変更後にプレミアム状態が反映されません</summary>
+            <div class="faq-answer">
+              <p>次の手順をお試しください。</p>
+              <ol>
+                <li>アプリにログインしている Google アカウントと、Google Play ストアで購入したときの Google アカウントが、どちらも購入時と同じアカウントになっているか確認します。</li>
+                <li>アプリの「設定」またはプラン画面で「購入を復元」をタップします。</li>
+                <li>それでも反映されない場合は、アプリの「設定」画面最下部にある「サポートID」と、Google Play の注文番号（GPA. から始まる番号）を添えてお問い合わせください。</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Q. メール連絡で定期購入を解約できますか？</summary>
+            <div class="faq-answer">
+              Google Play の仕組み上、運営側で定期購入の解約手続きを代行することはできません。解約は必ずお客様ご自身で Google Play ストアアプリの「お支払いと定期購入 ＞ 定期購入」からお手続きください。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">Q. 定期購入中にアプリを退会（アカウント削除）するとどうなりますか？</summary>
+            <div class="faq-answer">
+              アプリのアカウントを削除しても、Google Play の定期購入は自動解約されません。必ず先に Google Play で解約手続きを行ってください。退会後に同じ Google アカウントで登録し直しても、残り期間は自動では引き継がれず、現在の有効期間が終わるまでは同じ Google アカウントで再購入することもできません。誤って退会してしまった場合は、新しいサポートIDと注文番号（GPA.〜）を添えてお問い合わせください。有効期間を確認のうえ、原則として新しいアカウントへ残り期間分のプレミアム権限を個別に付与します。
+            </div>
+          </details>
         </div>
-        <div class="plan-box premium">
-          <div class="plan-title">プレミアムプラン</div>
-          <div class="plan-price">月額 360円（税込）</div>
-          <p>グループ共有（1グループ最大6人・最大3グループ）、在庫最大500件（買い物リストと合算）、ルーティン最大50件、バナー広告非表示、バーコード読み取り、色の一括設定、登録統計グラフ、作業履歴</p>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="heading-contact">
+        <h2 class="section-title" id="heading-contact">お問い合わせ・サポート窓口</h2>
+        <p>不具合のご報告やご利用に関するお問い合わせは、以下の専用メールアドレスまでご連絡ください。</p>
+        <div class="contact-panel">
+          <div class="contact-label">メールアドレス（サポート専用）</div>
+          <div class="contact-action">
+            <a class="btn-primary" href="mailto:shizuna.427.shizuna@gmail.com">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <path d="M3 7l9 6 9-6"></path>
+              </svg>
+              <span>shizuna.427.shizuna@gmail.com</span>
+            </a>
+          </div>
         </div>
-      </div>
-    </section>
+        <ul class="note-list">
+          <li>サポート対応は<strong>電子メール窓口のみ</strong>（電話・個別チャット等は非対応）です。</li>
+          <li>通常 <strong>3〜5営業日以内</strong> に返信します。</li>
+          <li>調査が必要な場合は、アプリ内「設定」画面最下部の<strong>サポートID</strong>を本文へご記載ください。</li>
+          <li>メールでの定期購入解約代行はできません。</li>
+        </ul>
+      </section>
 
-    <section class="card">
-      <h2>各種規約・ご案内</h2>
-      <nav class="nav-grid" aria-label="規約およびご案内リンク">
-        <a class="nav-btn" href="./terms.html"><span>利用規約</span><span class="arrow">→</span></a>
-        <a class="nav-btn" href="./privacy.html"><span>プライバシーポリシー</span><span class="arrow">→</span></a>
-        <a class="nav-btn" href="./tokushoho.html"><span>特定商取引法に基づく表記</span><span class="arrow">→</span></a>
-        <a class="nav-btn" href="./account-deletion.html"><span>アカウント・データ削除手順</span><span class="arrow">→</span></a>
-      </nav>
-    </section>
+      <section class="section section-divider" aria-labelledby="heading-overview">
+        <h2 class="section-title section-title--secondary" id="heading-overview">アプリの概要・料金</h2>
+        <p>「買い物＆在庫共有リスト」は、1人でも家族・パートナーとでも使える買い物・在庫管理アプリです（プレミアムプラン：月額 360円［税込］／1人が契約すると、その人が参加しているグループ〔最大3グループ・各グループ最大6人〕の全員が利用可能）。</p>
+        <p>まずはお支払い登録不要・期限なしの<strong>「1人用モード（無料・現在庫30件まで／買い物リスト・登録情報は30件の上限対象外）」</strong>で使い心地をお試しいただけます。</p>
 
-    <section class="card">
-      <h2>よくある質問（FAQ）</h2>
-
-      <details class="faq-item">
-        <summary>Q. グループの誰か1人がプレミアム登録すれば、他のメンバーも課金が必要ですか？</summary>
-        <div class="faq-answer">
-          いいえ、不要です。同じグループ内の誰か1人がプレミアムプランを契約していれば、そのグループに参加している他のメンバー（最大6人）も自動的にプレミアム機能をご利用いただけ、広告も非表示になります。重複課金にご注意ください。
+        <div class="plan-grid">
+          <div class="plan-card">
+            <div class="plan-name">無料プラン（1人用モード）</div>
+            <div class="plan-price">0円（お支払い登録不要・期限なし）</div>
+            <p class="plan-desc">現在庫30件まで（買い物リスト・登録情報は30件の上限対象外）、ルーティン・伝言3件まで、他のメンバーがプレミアム契約中のグループへの参加（合計3グループまで）、バナー広告表示あり</p>
+          </div>
+          <div class="plan-card plan-card--featured">
+            <div class="plan-name">プレミアムプラン</div>
+            <div class="plan-price">月額 360円（税込）</div>
+            <p class="plan-desc">グループ共有（契約者が参加する最大3グループ・各グループ最大6人）、在庫最大500件（買い物リストと合算）、登録情報最大1,000件、ルーティン・伝言最大50件、バナー広告非表示、バーコード読み取り、色の一括設定、登録統計グラフ、作業履歴</p>
+          </div>
         </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Q. プレミアムプランを解約すると、これまでのデータは消えますか？</summary>
-        <div class="faq-answer">
-          いいえ、既存の買い物リスト・在庫・登録情報（色カテゴリーや最大300件の登録日履歴を含む）・ルーティンは削除されません。ただし、2人以上が参加しているグループが無料プランに戻った場合は、1人になるか他のメンバーがプレミアム登録するまで追加・編集が一時ロックされます（閲覧・検索・買わずに使い切り・削除・グループ退出はいつでも可能です）。なお、「作業履歴（操作ログ）」は課金有無にかかわらず作成から約90日で自動削除され、無料期間中は新規記録されないため、90日を経過したログは再課金しても復元されません。
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Q. グループ内のデータを別のグループへ移行・コピーできますか？</summary>
-        <div class="faq-answer">
-          申し訳ありませんが、グループ間のデータ移行・コピー・統合機能は提供しておりません。グループから退出または退会された場合、誤削除されたデータの個別復元にも対応しておりませんのであらかじめご了承ください。
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Q. 機種変更後にプレミアム状態が反映されません</summary>
-        <div class="faq-answer">
-          ①アプリ内のログイン用 Google アカウントと、②Google Play ストアで購入手続きを行った Google アカウントの双方を購入時と同じアカウントに合わせた状態で、アプリ内「設定」またはプラン画面の「購入を復元」をお試しください。解決しない場合は、アプリ設定画面最下部の「サポートID」と Google Play の注文番号（GPA.から始まる番号）を添えてお問い合わせください。
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Q. メール連絡で定期購入を解約できますか？</summary>
-        <div class="faq-answer">
-          Google Play の仕組み上、運営側で定期購入の解約手続きを代行することはできません。解約は必ずお客様ご自身で Google Play ストアアプリの「お支払いと定期購入 ＞ 定期購入」からお手続きください。
-        </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>Q. 定期購入中にアプリを退会（アカウント削除）するとどうなりますか？</summary>
-        <div class="faq-answer">
-          アプリのアカウントを削除しても Google Play の定期購入は自動解約されません。必ず先に Google Play 側で解約手続きを行ってください。また、退会後に同じ Google アカウントで再登録しても残り期間は引き継がれず、現在の有効期間が満了するまで同一 Google アカウントでの再購入もできません。誤って退会された場合は、新しいサポートIDと注文番号（GPA.〜）を添えてお問い合わせください。
-        </div>
-      </details>
-    </section>
-
-    <section class="card" id="contact">
-      <h2>お問い合わせ・サポート窓口</h2>
-      <p>不具合のご報告やご利用に関するお問い合わせは、以下の専用メールアドレスまでご連絡ください。</p>
-      <div class="contact-box">
-        <div>メールアドレス（サポート専用）</div>
-        <div class="contact-mail"><a href="mailto:shizuna.427.shizuna@gmail.com">shizuna.427.shizuna@gmail.com</a></div>
-      </div>
-      <ul class="notes">
-        <li>サポート対応は<strong>電子メール窓口のみ</strong>（電話・個別チャット等は非対応）となります。</li>
-        <li>通常 <strong>3〜5営業日以内</strong> を目安に順次返信いたします。</li>
-        <li>調査が必要な場合は、アプリ内「設定」画面最下部の<strong>サポートID</strong>を本文へご記載ください。</li>
-        <li>メールでの定期購入解約代行は承れません。</li>
-      </ul>
-    </section>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <div class="footer-links">
-      <a href="./terms.html">利用規約</a>
-      <a href="./privacy.html">プライバシーポリシー</a>
-      <a href="./tokushoho.html">特定商取引法に基づく表記</a>
-      <a href="./account-deletion.html">アカウント・データ削除手順</a>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-links">
+        <a href="./terms.html">利用規約</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./tokushoho.html">特定商取引法に基づく表記</a>
+        <a href="./account-deletion.html">アカウント・データ削除手順</a>
+      </div>
+      <div class="footer-meta">配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
     </div>
-    <div>配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
   </footer>
 </body>
 </html>

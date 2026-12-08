@@ -5,233 +5,125 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>特定商取引法に基づく表記｜買い物＆在庫共有リスト</title>
   <meta name="description" content="Androidアプリ「買い物＆在庫共有リスト」の特定商取引法に基づく表記です。">
-  <style>
-    :root {
-      --bg: #f6f8f7;
-      --surface: #ffffff;
-      --text: #1f2933;
-      --muted: #52606d;
-      --border: #d9e2ec;
-      --accent: #0f766e;
-      --accent-soft: #e6f4f1;
-      --accent-dark: #115e59;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.75;
-      font-size: 15px;
-      -webkit-text-size-adjust: 100%;
-    }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .topbar {
-      background: #ffffff;
-      border-bottom: 1px solid var(--border);
-      padding: 12px 16px;
-    }
-    .topbar-inner {
-      max-width: 780px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 13.5px;
-    }
-    .topbar-brand {
-      font-weight: 700;
-      color: var(--accent-dark);
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 24px 16px 48px;
-    }
-    .doc {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 22px;
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 24px;
-      color: var(--text);
-      line-height: 1.35;
-    }
-    .meta {
-      font-size: 13px;
-      color: var(--muted);
-      margin-bottom: 20px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-    dl.spec-list {
-      margin: 0;
-      border-top: 1px solid var(--border);
-    }
-    .spec-row {
-      display: grid;
-      grid-template-columns: 210px 1fr;
-      border-bottom: 1px solid var(--border);
-    }
-    .spec-row dt {
-      background: #f8fbfa;
-      color: var(--accent-dark);
-      font-weight: 700;
-      padding: 14px 14px;
-      font-size: 14px;
-      border-right: 1px solid var(--border);
-    }
-    .spec-row dd {
-      margin: 0;
-      padding: 14px 16px;
-      font-size: 14.5px;
-    }
-    .spec-row dd p {
-      margin: 0 0 8px;
-    }
-    .spec-row dd p:last-child {
-      margin-bottom: 0;
-    }
-    .sub-note {
-      font-size: 13.5px;
-      color: var(--muted);
-    }
-    @media (max-width: 640px) {
-      .spec-row {
-        grid-template-columns: 1fr;
-      }
-      .spec-row dt {
-        border-right: none;
-        border-bottom: 1px solid #e6eeec;
-        padding: 10px 12px;
-      }
-      .spec-row dd {
-        padding: 12px;
-      }
-    }
-    footer {
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      padding: 24px 16px;
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-bottom: 12px;
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="topbar-brand" href="./index.html">← 買い物＆在庫共有リスト トップ</a>
-      <span>特定商取引法に基づく表記</span>
+  <!-- 共通ヘッダー・ナビゲーション -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="./index.html">買い物＆在庫共有リスト</a>
+      <nav class="site-nav" aria-label="サイト内ナビゲーション">
+        <ul class="site-nav-list">
+          <li><a class="site-nav-link" href="./index.html">トップ</a></li>
+          <li><a class="site-nav-link" href="./terms.html">利用規約</a></li>
+          <li><a class="site-nav-link" href="./privacy.html">プライバシーポリシー</a></li>
+          <li><a class="site-nav-link" href="./tokushoho.html" aria-current="page">特定商取引法に基づく表記</a></li>
+          <li><a class="site-nav-link" href="./account-deletion.html">アカウント削除</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main class="container">
-    <article class="doc">
-      <h1>特定商取引法に基づく表記</h1>
-      <div class="meta">施行日：2027年〇月〇日 ／ 最終更新日：2027年〇月〇日</div>
+  <!-- メインコンテンツ -->
+  <main class="page-main">
+    <div class="content-wrap">
+      <article>
+        <header class="doc-header">
+          <h1 class="doc-title">特定商取引法に基づく表記</h1>
+          <p class="doc-meta">最終更新日：2027年〇月〇日</p>
+        </header>
 
-      <dl class="spec-list">
-        <div class="spec-row">
-          <dt>対象アプリ名称</dt>
-          <dd>買い物＆在庫共有リスト（端末上の表示名：買い物＆在庫リスト）</dd>
-        </div>
+        <!-- 特定商取引法 表記一覧 -->
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>対象アプリ名称</dt>
+            <dd>買い物＆在庫共有リスト（端末上の表示名：買い物＆在庫リスト）</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>販売事業者（Google Play 配信者）</dt>
-          <dd>［配信事業者の屋号］</dd>
-        </div>
+          <div class="spec-row">
+            <dt>販売事業者（Google Play 配信者）</dt>
+            <dd>［配信事業者の屋号］</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>運営統括責任者・所在地・電話番号</dt>
-          <dd>
-            <p>特定商取引法第11条ただし書の規定に基づき、下記サポート窓口メールアドレスへご請求があった場合に遅滞なく電子メールにて開示いたします。</p>
-            <p class="sub-note">※通常のサポート・お問い合わせは電子メール窓口のみで承っております（電話によるサポート対応は行っておりません）。</p>
-          </dd>
-        </div>
+          <div class="spec-row">
+            <dt>販売事業者の氏名・住所・電話番号</dt>
+            <dd>
+              <p>販売事業者（［配信事業者の屋号］）の氏名、住所および電話番号は、特定商取引法第11条ただし書の規定に基づき、下記サポート窓口メールアドレスへご請求があった場合に、遅滞なく電子メールにて開示します。</p>
+              <p class="sub-note">※通常のサポート・お問い合わせは電子メール窓口のみで受け付けています（電話によるサポート対応は行っていません）。</p>
+            </dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>企画・開発・運営・サポート窓口</dt>
-          <dd>
-            <p><strong>しずな（雫凪）</strong></p>
-            <p>メールアドレス：<a href="mailto:shizuna.427.shizuna@gmail.com">shizuna.427.shizuna@gmail.com</a></p>
-            <p class="sub-note">※対応方法：電子メール窓口のみ（通常3〜5営業日以内に順次返信いたします）。</p>
-          </dd>
-        </div>
+          <div class="spec-row">
+            <dt>企画・開発・運営・サポート窓口</dt>
+            <dd>
+              <p><strong>しずな（雫凪）</strong></p>
+              <p>メールアドレス：<a href="mailto:shizuna.427.shizuna@gmail.com">shizuna.427.shizuna@gmail.com</a></p>
+              <p class="sub-note">※対応方法：電子メール窓口のみ（通常3〜5営業日以内に順次返信します）。</p>
+            </dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>販売価格</dt>
-          <dd>
-            <p><strong>プレミアムプラン：月額 360円（税込）</strong></p>
-            <p class="sub-note">※アプリ本体のダウンロードおよび無料プラン（1人用モード）は無料です。最新価格はアプリ内の購入画面にも表示されます。</p>
-          </dd>
-        </div>
+          <div class="spec-row">
+            <dt>販売価格</dt>
+            <dd>
+              <p><strong>プレミアムプラン：月額 360円（税込）</strong></p>
+              <p class="sub-note">※無料体験期間はありません。アプリ本体のダウンロードおよび無料プラン（1人用モード）は無料です。最新価格はアプリ内の購入画面にも表示されます。</p>
+            </dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>商品代金以外の必要料金</dt>
-          <dd>アプリのダウンロード、データ同期およびご利用に伴うインターネット通信料はお客様のご負担となります。</dd>
-        </div>
+          <div class="spec-row">
+            <dt>商品代金以外の必要料金</dt>
+            <dd>アプリのダウンロード、データ同期およびご利用に伴うインターネット通信料はお客様のご負担です。</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>お支払い方法</dt>
-          <dd>Google Play ストアが定める決済方法（クレジットカード、キャリア決済、Google Play ギフトコード等）</dd>
-        </div>
+          <div class="spec-row">
+            <dt>お支払い方法</dt>
+            <dd>Google Play ストアが定める決済方法（クレジットカード、キャリア決済、Google Play ギフトコード等）</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>お支払い時期および自動更新</dt>
-          <dd>Google Play での購入手続き完了時に初回決済が行われ、以降はお客様ご自身で解約手続きを行わない限り、1ヶ月ごとに自動更新・課金されます。</dd>
-        </div>
+          <div class="spec-row">
+            <dt>お支払い時期および自動更新</dt>
+            <dd>Google Play での購入手続き完了時に初回決済が行われ、以降はお客様ご自身で解約手続きを行わない限り、1ヶ月ごとに自動更新・課金されます。</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>サービスの提供時期</dt>
-          <dd>Google Play での決済完了後、直ちにプレミアム機能をご利用いただけます。</dd>
-        </div>
+          <div class="spec-row">
+            <dt>サービスの提供時期</dt>
+            <dd>Google Play での決済完了後、直ちにプレミアム機能をご利用いただけます。</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>動作環境</dt>
-          <dd>Android 搭載スマートフォン（対応 OS バージョン等の詳細は Google Play ストアの本アプリ掲載ページをご参照ください）。</dd>
-        </div>
+          <div class="spec-row">
+            <dt>動作環境</dt>
+            <dd>Android 搭載スマートフォン（対応 OS バージョン等の詳細は Google Play ストアの本アプリ掲載ページをご参照ください）。</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>返品・キャンセル・返金について</dt>
-          <dd>デジタルコンテンツおよびオンラインサービスの性質上、法令に定めがある場合を除き、決済完了後のキャンセル・返金および利用期間途中の日割り返金には応じかねます。</dd>
-        </div>
+          <div class="spec-row">
+            <dt>返品・キャンセル・返金について</dt>
+            <dd>デジタルコンテンツおよびオンラインサービスの性質上、法令に定めがある場合および Google Play の返金ポリシーに基づき Google が返金を行う場合を除き、決済完了後のキャンセル・返金および利用期間途中の日割り返金には応じません。</dd>
+          </div>
 
-        <div class="spec-row">
-          <dt>定期購入の解約方法</dt>
-          <dd>
-            <p>次回更新日の<strong>24時間前まで</strong>に、お客様ご自身で Google Play ストアアプリの「お支払いと定期購入 ＞ 定期購入」から解約手続きを行ってください。</p>
-            <p>解約手続きを完了した後も、<strong>現在の有効期間が終了するまで</strong>プレミアム機能をご利用いただけます。</p>
-            <p class="sub-note">※電子メールによる運営者への連絡での解約代行はできません。また、アプリのアンインストールやアカウント削除を行っても Google Play の定期購入は自動解約されませんのでご注意ください。</p>
-          </dd>
-        </div>
-      </dl>
-    </article>
+          <div class="spec-row">
+            <dt>定期購入の解約方法</dt>
+            <dd>
+              <p>次回更新日の<strong>24時間前まで</strong>に、お客様ご自身で Google Play ストアアプリの「お支払いと定期購入 ＞ 定期購入」から解約手続きを行ってください。</p>
+              <p>解約手続きを完了した後も、<strong>現在の有効期間が終了するまで</strong>プレミアム機能をご利用いただけます。</p>
+              <p class="sub-note">※電子メールによる運営者への連絡での解約代行はできません。また、アプリのアンインストールやアカウント削除を行っても Google Play の定期購入は自動解約されませんのでご注意ください。</p>
+            </dd>
+          </div>
+        </dl>
+      </article>
+    </div>
   </main>
 
-  <footer>
-    <div class="footer-links">
-      <a href="./index.html">トップ・FAQ</a>
-      <a href="./terms.html">利用規約</a>
-      <a href="./privacy.html">プライバシーポリシー</a>
-      <a href="./account-deletion.html">アカウント・データ削除手順</a>
+  <!-- 共通フッター -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-links">
+        <a href="./index.html">トップ・FAQ</a>
+        <a href="./terms.html">利用規約</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./account-deletion.html">アカウント・データ削除手順</a>
+      </div>
+      <div class="footer-meta">配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
     </div>
-    <div>配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
   </footer>
 </body>
 </html>
