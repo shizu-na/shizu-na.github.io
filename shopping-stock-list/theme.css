@@ -1,0 +1,15 @@
+:root {
+  --color-accent: #1d4ed8;
+  --color-accent-soft: #eff6ff;
+  --color-accent-border: #bfdbfe;
+  --color-accent-text: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-accent: #60a5fa;
+    --color-accent-soft: #172554;
+    --color-accent-border: #1e3a8a;
+    --color-accent-text: #0f172a;
+  }
+}
