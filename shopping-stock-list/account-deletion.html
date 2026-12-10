@@ -29,12 +29,12 @@
       <article>
         <header class="doc-header">
           <h1 class="doc-title">アカウント・データ削除手順</h1>
-          <p class="doc-meta">最終更新日：2027年〇月〇日</p>
+          <p class="doc-meta">最終更新日：2027年1月1日</p>
         </header>
 
         <div class="doc-body">
           <div class="info-box">
-            <strong>対象アプリ：</strong>買い物＆在庫共有リスト（端末上の表示名：買い物＆在庫リスト ／ パッケージID：<code>com.shizuna.restock</code> ／ 配信者：［配信事業者の屋号］）
+            <strong>対象アプリ：</strong>買い物＆在庫共有リスト（端末上の表示名：買い物＆在庫リスト ／ パッケージID：<code>com.shizuna.restock</code> ／ 配信者：kasouzou）
           </div>
 
           <aside class="alert-box alert-box--warning" aria-labelledby="alert-before-deletion">
@@ -49,18 +49,18 @@
           <h2 id="choose-method">削除方法を選ぶ</h2>
           <nav aria-labelledby="choose-method">
             <ul>
-              <li><a href="#method-in-app"><strong>アプリ内で即時削除する</strong></a>。端末にアプリがあり、ログインできる方はこちらをおすすめします。</li>
+              <li><a href="#method-in-app"><strong>アプリ内からアカウントを削除する</strong></a>。端末にアプリがあり、ログインできる方はこちらをおすすめします。</li>
               <li><a href="#method-email"><strong>メールで削除を申請する</strong></a>。アプリを削除済みの方や、端末紛失などでアプリを開けない方も申請できます。通常3〜5営業日以内に対応します。</li>
             </ul>
           </nav>
-          <p>削除されたアカウントおよび1人用グループのデータは復元できません。</p>
+          <p>削除したアカウントやグループのデータを利用者向けに復元することはできません。</p>
 
-          <h2 id="method-in-app">方法1：アプリ内から即時削除する（推奨）</h2>
-          <p>アプリが端末にインストールされている場合は、アプリ内からいつでも即時削除できます。</p>
+          <h2 id="method-in-app">アプリ内からアカウントを削除する（推奨）</h2>
           <ol class="step-list">
             <li class="step-item">端末で「買い物＆在庫リスト」アプリを開き、削除したい Google アカウントでログインします。</li>
             <li class="step-item">画面右上の「設定（歯車アイコン）」を開き、画面下部の「アカウントを削除」をタップします。<br>（※グループ未参加の画面では、右上メニューの「アカウントを削除」から実行できます。）</li>
-            <li class="step-item">確認ダイアログの注意事項を確認のうえ実行すると、アカウント削除が直ちに完了します。</li>
+            <li class="step-item">確認ダイアログに表示される注意事項を読み、削除に進みます。</li>
+            <li class="step-item">Google で本人確認を行います。本人確認後にアカウントの削除処理が実行されます。</li>
           </ol>
 
           <h2 id="method-email">方法2：アプリを削除済み・起動できない場合（メールによるアカウント削除申請）</h2>
@@ -87,7 +87,7 @@
           </ul>
 
           <!-- データ処理マトリクス表 -->
-          <h2 id="data-handling">削除されるデータと保持・匿名化されるデータ</h2>
+          <h2 id="data-handling">削除されるデータと、削除後も残るデータ</h2>
           <p>アカウント削除を実行した場合、各データは以下の区分に従って処理されます。</p>
 
           <p class="table-scroll-hint" id="deletion-table-scroll">表は横にスクロールできます。</p>
@@ -102,24 +102,19 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>アカウント認証情報・プロフィール</strong><br><span class="sub-note">Firebase Authentication 等</span></td>
-                  <td><span class="badge badge--danger">即時削除</span></td>
-                  <td>本番データベースから直ちに消去されます。システム障害対策用のバックアップからも最大30日以内に自動消去されます。</td>
+                  <td><strong>アプリのアカウント認証情報・プロフィール</strong></td>
+                  <td><span class="badge badge--danger">アカウント削除時</span></td>
+                  <td>アカウント削除の処理で、本アプリの認証情報とプロフィールを削除します。</td>
                 </tr>
                 <tr>
-                  <td><strong>1人用モード／最後のメンバーのグループデータ</strong><br><span class="sub-note">買い物リスト、在庫、期限、登録情報、ルーティン、作業履歴、設定等</span></td>
-                  <td><span class="badge badge--danger">即時削除</span></td>
-                  <td>ご自身が最後のメンバーとなっているグループの全データを直ちに消去します（バックアップからも最大30日以内に自動消去）。復元はできません。</td>
+                  <td><strong>自分が最後のメンバーだったグループ</strong></td>
+                  <td><span class="badge badge--danger">バックグラウンドで削除</span></td>
+                  <td>買い物リスト・在庫・登録情報など、そのグループに残るデータは、アカウント削除後にバックグラウンドで削除します。削除したデータは利用者向けに復元できません。</td>
                 </tr>
                 <tr>
-                  <td><strong>2人以上が参加中の共有グループデータ</strong><br><span class="sub-note">リスト・在庫・登録情報・ルーティン、履歴内の表示名</span></td>
-                  <td><span class="badge badge--neutral">匿名化して保持</span></td>
-                  <td>他メンバーが引き続き利用できるようグループ内データは保持されます。作業履歴や更新者名に含まれるご自身の表示名は「退会したメンバー」へ匿名化され、アカウントとの紐づけは解除されます。</td>
-                </tr>
-                <tr>
-                  <td><strong>作業履歴（操作ログ）</strong></td>
-                  <td>約90日で自動削除</td>
-                  <td>課金や退会の有無にかかわらず、作成から約90日後に自動で物理削除されます。</td>
+                  <td><strong>ほかのメンバーが残る共有グループ</strong></td>
+                  <td><span class="badge badge--neutral">保持・表示名を置換</span></td>
+                  <td>ほかのメンバーが引き続き使えるよう、共有データは保持します。作業履歴や更新者欄などに表示される退会者の名前は、バックグラウンドで「退会したメンバー」に置き換えます。一部の記録には内部識別子が残る場合があります。</td>
                 </tr>
                 <tr>
                   <td><strong>お問い合わせ・メール削除申請の記録</strong></td>
@@ -134,6 +129,7 @@
               </tbody>
             </table>
           </div>
+          <p>障害対策用のバックアップには、削除後もデータが残る場合があります。</p>
         </div>
       </article>
     </div>
@@ -147,7 +143,7 @@
         <a href="./privacy.html">プライバシーポリシー</a>
         <a href="./tokushoho.html">特定商取引法に基づく表記</a>
       </div>
-      <div class="footer-meta">配信者（パブリッシャー）：［配信事業者の屋号］ ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
+      <div class="footer-meta">配信者（パブリッシャー）：kasouzou ／ 企画・開発・運営・データ管理責任者：しずな（雫凪）</div>
     </div>
   </footer>
 </body>
