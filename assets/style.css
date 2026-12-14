@@ -729,6 +729,10 @@ a:hover {
   flex-wrap: wrap;
 }
 
+.hub-target-item:only-child {
+  padding: var(--space-4) var(--space-5);
+}
+
 .hub-target-name {
   display: flex;
   align-items: center;
@@ -1605,7 +1609,8 @@ a:hover {
   .alert-box,
   .toc,
   .diagram-box,
-  .summary-section {
+  .summary-section,
+  .hub-target-item:only-child {
     padding: var(--space-4);
   }
 
