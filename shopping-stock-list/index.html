@@ -7,6 +7,39 @@
   <meta name="description" content="買い物リスト・家の在庫・賞味期限・家事ルーティンを管理・共有できるAndroidアプリ「買い物＆在庫共有リスト」の公式サポート・FAQ・各種規約ページです。">
   <link rel="stylesheet" href="../assets/style.css">
   <link rel="stylesheet" href="./theme.css">
+  <style>
+    .app-screenshots {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-4);
+      max-width: 640px;
+      margin: var(--space-6) auto 0;
+    }
+
+    .app-screenshots figure {
+      margin: 0;
+    }
+
+    .app-screenshots img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--color-accent-border);
+      border-radius: var(--radius-md);
+    }
+
+    .app-screenshots figcaption {
+      margin-top: var(--space-2);
+      color: var(--color-muted);
+      font-size: var(--text-sm);
+    }
+
+    @media (max-width: 640px) {
+      .app-screenshots {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -35,7 +68,7 @@
             <h1 class="page-hero-title" id="page-title">買い物＆在庫共有リスト</h1>
           </div>
         </div>
-        <p class="page-hero-lead">買い物リスト・家の在庫・賞味期限・家事ルーティンを、1人でも家族・パートナーとでもリアルタイムに管理・共有できる Android アプリです。</p>
+        <p class="page-hero-lead">買ったものは在庫へ。また買うものはリストへ。1人でも、家族やパートナーと一緒でも使える Android アプリです。</p>
         <nav class="hero-actions" aria-label="ページ内ショートカット">
           <a class="btn-pill-ghost" href="#plans">料金・プラン比較 ↓</a>
           <a class="btn-pill-ghost" href="#faq">よくある質問（FAQ） ↓</a>
@@ -48,7 +81,6 @@
       <section class="section" aria-labelledby="heading-features">
         <div class="section-header">
           <h2 class="section-title" id="heading-features">アプリの特徴</h2>
-          <p class="section-lead">お支払い登録不要・期限なしの「1人用モード（無料）」から、すぐにお試しいただけます。</p>
         </div>
 
         <div class="feature-grid">
@@ -61,8 +93,8 @@
                 <path d="M9 16h4"></path>
               </svg>
             </div>
-            <h3 class="feature-title">買い物・在庫・期限をひとまとめ</h3>
-            <p class="feature-desc">買い物リスト、家の現在庫、賞味期限、家事ルーティン・伝言まで1つのアプリで管理できます。</p>
+            <h3 class="feature-title">買う前に、家の在庫を確認</h3>
+            <p class="feature-desc">買い物リストを見ながら、家に残っているものも確認できます。</p>
           </div>
 
           <div class="feature-card">
@@ -75,7 +107,7 @@
               </svg>
             </div>
             <h3 class="feature-title">1人の契約でグループ全員が使える</h3>
-            <p class="feature-desc">グループ内の誰か1人がプレミアム契約すれば、他のメンバーは追加料金なしで全機能を利用できます。</p>
+            <p class="feature-desc">同じグループのメンバーと、買い物リストや家の在庫、ルーティン・伝言を共有できます。</p>
           </div>
 
           <div class="feature-card">
@@ -85,9 +117,20 @@
                 <path d="M9 12l2 2 4-4"></path>
               </svg>
             </div>
-            <h3 class="feature-title">無料のまま期限なしでお試し</h3>
-            <p class="feature-desc">お支払い情報の登録は不要。買い物リストと登録情報は無料枠（現在庫30件）の上限対象外です。</p>
+            <h3 class="feature-title">1人で使うなら無料</h3>
+            <p class="feature-desc">1人で使う場合は、支払い方法の登録なしで利用できます。</p>
           </div>
+        </div>
+
+        <div class="app-screenshots">
+          <figure>
+            <img src="./screenshot-shopping.jpg" width="1080" height="2121" alt="買い物リストにチェック欄や品目ごとの在庫が表示された画面" loading="lazy">
+            <figcaption><strong>買い物</strong> — 家の在庫を見ながら、買うものをチェック。</figcaption>
+          </figure>
+          <figure>
+            <img src="./screenshot-stock.jpg" width="1080" height="2112" alt="食品が期限切れ・今日まで、3日以内などに分かれて表示された在庫画面" loading="lazy">
+            <figcaption><strong>在庫</strong> — 期限が近い食品をひと目で確認。</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -95,18 +138,18 @@
       <section class="section" id="plans" aria-labelledby="heading-plans">
         <div class="section-header">
           <h2 class="section-title" id="heading-plans">料金・プラン比較</h2>
-          <p class="section-lead">1人利用は無料のまま継続でき、家族やパートナーと共有したいときにプレミアムプランへ切り替えられます。</p>
+          <p class="section-lead">プレミアムプランでは、家族やパートナーと同じグループで使えます。</p>
         </div>
 
         <!-- グループ共有の仕組み図解 -->
         <div class="diagram-box" aria-label="プレミアムプランのグループ共有の仕組み">
-          <p class="diagram-label">プレミアムは契約者が所属するグループに適用</p>
+          <p class="diagram-label">1人の契約で、同じグループの全員が使えます（最大6人）</p>
           <div class="hub-diagram">
             <div class="hub-source">
-              <span class="badge badge--accent">代表 1人が契約</span>
+              <span class="badge badge--accent">メンバー1人が契約</span>
               <div class="hub-source-title">プレミアムプラン</div>
               <div class="hub-source-price">月額 360円（税込）</div>
-              <p class="hub-source-note">他のメンバーは追加課金不要。<br>契約者が所属する1グループ（最大6人）に適用されます。</p>
+              <p class="hub-source-note">他のメンバーは追加料金なしで使えます。</p>
             </div>
 
             <div class="hub-connector" aria-hidden="true">
@@ -128,7 +171,7 @@
               </div>
             </div>
           </div>
-          <p class="diagram-caption">※すでにグループ内の誰かが契約している場合、他のメンバーは追加契約しないでください。契約者がグループを退出・退会すると、他に契約中のメンバーがいない限りプレミアム適用は終了します。</p>
+          <p class="diagram-caption">プレミアムの適用条件は<a href="#faq">よくある質問</a>をご覧ください。</p>
         </div>
 
         <!-- 比較テーブル -->
@@ -140,9 +183,8 @@
                 <th scope="col">機能・上限</th>
                 <th scope="col">
                   <div class="compare-plan-head">
-                    <span>無料プラン（1人用モード）</span>
+                    <span>無料プラン</span>
                     <span class="compare-plan-price">0円</span>
-                    <span class="compare-sub">お支払い登録不要・期限なし</span>
                   </div>
                 </th>
                 <th scope="col" class="compare-col--featured">
@@ -158,7 +200,7 @@
               <tr>
                 <th scope="row">グループ共有</th>
                 <td>
-                  他のメンバーがプレミアム契約中のグループに参加できます。所属できるグループは1アカウントにつき1グループです。
+                  有効なプレミアム権限があるグループに参加できます。所属できるグループは1アカウントにつき1グループです。
                 </td>
                 <td class="compare-col--featured">
                   <span class="compare-val">1アカウントにつき1グループ・最大6人</span>
@@ -168,7 +210,8 @@
               <tr>
                 <th scope="row">在庫・買い物リストの上限</th>
                 <td>
-                  <span class="compare-val">現在庫30件まで</span>
+                  <span class="compare-val">在庫の追加上限は既定30件</span>
+                  <span class="compare-sub">この30件に買い物リストと登録した品目は含まれません。</span>
                   <span class="compare-sub">買い物リストと現在庫は合計で1グループあたり最大500件</span>
                 </td>
                 <td class="compare-col--featured">
@@ -176,13 +219,13 @@
                 </td>
               </tr>
               <tr>
-                <th scope="row">登録情報（マスタ）</th>
+                <th scope="row">登録した品目</th>
                 <td><span class="compare-val">1グループあたり最大1,000件</span></td>
                 <td class="compare-col--featured"><span class="compare-val">1グループあたり最大1,000件</span></td>
               </tr>
               <tr>
                 <th scope="row">ルーティン・伝言</th>
-                <td>3件まで</td>
+                <td>既定3件まで</td>
                 <td class="compare-col--featured">
                   <span class="compare-val">最大50件</span>
                   <span class="compare-sub">1グループあたり</span>
@@ -224,29 +267,29 @@
           <details class="faq-item">
             <summary class="faq-summary">Q. グループの誰か1人がプレミアム登録すれば、他のメンバーも課金が必要ですか？</summary>
             <div class="faq-answer">
-              <strong>いいえ、不要です。</strong>同じグループ内の誰か1人がプレミアムプランを契約していれば、グループ全員（契約者を含め、最大6人）が追加料金なしでプレミアム機能を利用でき、広告も表示されなくなります。すでにグループ内の誰かが契約している場合は、追加で契約しないでください。なお、契約者がグループを退出または退会すると、他に契約中のメンバーがいない限り、そのグループへのプレミアム適用は終了します。
+              <strong>いいえ、不要です。</strong>同じグループに有効なプレミアム権限（定期購入・無償付与）を持つメンバーが1人いれば、全員（最大6人）が追加料金なし・広告なしでプレミアム機能を利用できます。退出・退会後も、有効なプレミアム権限を持つメンバーが残っていれば適用は続きます。
             </div>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-summary">Q. 自分もプレミアム契約中に、契約者がいるグループへ参加するとどうなりますか？</summary>
+            <summary class="faq-summary">Q. 定期購入中に、プレミアムが適用されているグループへ参加するとどうなりますか？</summary>
             <div class="faq-answer">
-              参加自体は可能ですが、ご自身の定期購入は自動解約されません。同じグループ内に他の契約者がいる場合は追加のお支払いは不要ですので、不要な定期購入は Google Play の「定期購入」から解約してください。
+              参加自体は可能ですが、ご自身の定期購入は自動解約されません。参加先でほかのメンバーのプレミアム権限が有効な間は、追加のお支払いは不要です。必要に応じて Google Play の「定期購入」からご自身の契約を解約してください。
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-summary">Q. プレミアムプランを解約すると、これまでのデータは消えますか？</summary>
             <div class="faq-answer">
-              <p><strong>買い物リスト・在庫・登録情報・ルーティンは、解約だけで削除されることはありません。</strong>登録情報に含まれる色カテゴリーや最大300件の登録日履歴も残ります。</p>
-              <p>有効なプレミアム契約者がいない、2人以上のグループでは、追加・編集が制限されます。閲覧・検索・買わずに使い切る操作・削除・グループ退出は可能です。</p>
+              <p><strong>買い物リスト・在庫・登録した品目・ルーティンは、解約だけで削除されることはありません。</strong>登録した品目の色カテゴリーや最大300件の登録日履歴も残ります。</p>
+              <p>有効なプレミアム権限を持つメンバーがいない2人以上のグループでは、追加・編集が制限されます。閲覧・検索・買わずに使い切る操作・削除・グループ退出は可能です。</p>
             </div>
           </details>
 
           <details class="faq-item">
             <summary class="faq-summary">Q. 解約後、作業履歴はどうなりますか？</summary>
             <div class="faq-answer">
-              作業履歴の保持期間は、定期購入の有効期間とは別に管理されます。無料プランのグループでは、作業履歴は新たに記録されません。
+              作業履歴（操作ログ）は作成から約90日で自動削除されます。無料プラン期間中は作業履歴の新規記録・閲覧はできません。削除された履歴はプレミアムプランに戻しても復元できません。
             </div>
           </details>
 
@@ -263,7 +306,7 @@
             <div class="faq-answer">
               <p>次の手順をお試しください。</p>
               <ol>
-                <li>アプリにログインしている Google アカウントと、Google Play ストアで購入したときの Google アカウントが、どちらも購入時と同じアカウントになっているか確認します。</li>
+                <li>本アプリには購入時に本アプリで使っていた Google アカウントでログインし、Google Play ストアでは購入に使ったアカウントを選択します。</li>
                 <li>アプリの「設定」またはプラン画面で「購入を復元」をタップします。</li>
                 <li>それでも反映されない場合は、アプリの「設定」画面最下部にある「サポートID」と、Google Play の注文番号（<code>GPA.</code> から始まる番号）を添えてお問い合わせください。</li>
               </ol>
@@ -280,7 +323,8 @@
           <details class="faq-item">
             <summary class="faq-summary">Q. 定期購入中にアプリを退会（アカウント削除）するとどうなりますか？</summary>
             <div class="faq-answer">
-              <p>アプリのアカウントを削除しても、<strong>Google Play の定期購入は自動解約されません。</strong>必ず先に Google Play で解約手続きを行ってください。退会後に同じ Google アカウントで登録し直しても、残り期間は自動では引き継がれず、現在の有効期間が終わるまでは同じ Google アカウントで再購入することもできません。</p>
+              <p><strong>アカウント削除では Google Play の定期購入は解約されません。</strong>自動更新が有効な場合は、削除後も更新・請求が続きます。解約前でも退会できます。退会前に、購入に使った Google Play アカウントの「定期購入」で契約状況を確認し、必要に応じて解約することをおすすめします。</p>
+              <p>退会後に同じ Google アカウントで本アプリに登録し直しても、定期購入の残り期間は自動では引き継がれません。現在の有効期間が満了するまでは、購入に使った Google Play アカウントで再購入できません。</p>
               <p>誤ってアカウントを削除した場合は、新しいサポートIDと Google Play の注文番号を添えてお問い合わせください。購入状況と残りの利用期間を確認のうえ、残り期間分のプレミアム権限を個別に付与することがあります。</p>
             </div>
           </details>
